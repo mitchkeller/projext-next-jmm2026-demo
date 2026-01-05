@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- When creating a new activity, make a copy of this file with appropriate name -->
+<worksheet>
+  <title>A Platypus Adventure</title>
+
+<page>
+  <!-- Exercises start here. -->
+  <exercise workspace="1in">
+    <statement>
+      <p>
+        Picasso the platypus is meandering and foraging up the creek he lives in.
+Periodically his progress is slowed down or paused when he has to climb over
+an obstacle to continue on his way. The plot below shows the velocity <m>v</m>
+(m/min) that Picasso travels as time <m>t</m> goes on (min).
+      </p>
+      <image width="66%">
+        <shortdescription>The graph of Picasso's velocity function</shortdescription>
+        <description>
+          <p>
+            The graph of <m>v(t) = 60\cos(t) + 60</m>. The horizontal axis ranges from <m>t=0</m> to <m>t=3\pi</m>.
+          </p>
+        </description>
+        <prefigure xmlns="https://prefigure.org" label="picasso-trig">
+          <diagram dimensions="(400,250)" margins="(5,10,25,25)">
+            <definition>v(t)=60*cos(t)+60</definition>
+            <coordinates bbox="(-pi/2, -10, 13*pi/4, 130)">
+              <grid spacings="((0,pi/2,3*pi),(0,20,120))"/>
+              <axes h-pi-format="yes" arrows="1" 
+                    clear-background="yes"
+                    vlabels="(0,40,120)">
+                <xlabel><m>t</m></xlabel>
+                <ylabel><m>v(t)</m></ylabel>
+              </axes>
+              <graph at="graph" function="v" 
+                    domain="(0,3*pi)"/>
+              <label anchor="(2*pi, v(2*pi))" 
+                    alignment="nw" clear-background="yes" 
+                    offset="(-3,3)">
+                <m>v(t)=60\cos(t) + 60</m>
+              </label>
+            </coordinates>
+          </diagram>
+        </prefigure>
+      </image>
+      <p>
+        At what times <m>t</m> is Picasso briefly stopped?
+      </p>
+    </statement>
+  </exercise>
+  <exercise workspace="2in">
+    <statement>
+      <p>
+        Determine the total distance Picasso travels away from his burrow in <m>t=\frac{\pi}{3}</m> seconds.
+      </p>
+    </statement>
+  </exercise>
+</page>
+<page>
+  <exercise>
+    <introduction>
+      <p>
+        Picasso the platypus travels between ponds 1, 2, and 3 with the following transition probabilities. We shall model the probability distribution that he is in a given state by a Markov Chain.
+      </p>
+    </introduction>
+    <task workspace="0in">
+      <statement>
+        <p>
+          Write the probability transition matrix for this Markov Chain.
+        </p>
+        <sidebyside widths="33% 67%">
+          <image source="picasso-transition-diagram.png">
+            <shortdescription>The transition diagram for Picasso</shortdescription>
+          </image>
+          <p>
+            <nbsp/>
+          </p>
+        </sidebyside>
+      </statement>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Is this Markov Chain aperiodic? Very briefly justify.
+        </p>
+      </statement>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Find the steady state probability distribution <m>\pi</m>.
+        </p>
+      </statement>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          From your stationary distribution, which pond are we least likely to spot Picasso?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+  <exercise>
+    <title>Bonus point</title>
+    <statement>
+      <p>
+        Picasso is a secret agent. Suppose a trap is set for him in pond 1 and once he is captured he stays there. What is the probability transition matrix for this absorbing Markov Chain?
+      </p>
+    </statement>
+  </exercise>
+</page>
+</worksheet>
